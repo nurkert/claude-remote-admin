@@ -1,0 +1,12 @@
+# Never commit secrets or runtime state
+.credentials.json
+*credentials.json
+.claude.json
+.claude/
+*.debug.log
+*.log
+
+# OS / editor junk
+.DS_Store
+*.swp
+*~
